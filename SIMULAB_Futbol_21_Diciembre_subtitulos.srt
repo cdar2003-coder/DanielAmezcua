@@ -1,0 +1,107 @@
+1
+00:00:00,264 --> 00:00:02,615
+¡Arrancamos la semana con fútbol europeo!
+
+2
+00:00:02,635 --> 00:00:04,910
+2 partidos, 200,000 simulaciones
+
+3
+00:00:04,930 --> 00:00:06,780
+y 3 bonus individuales.
+
+4
+00:00:07,418 --> 00:00:09,239
+Chelsea recibe a un Aston Villa que acumula
+
+5
+00:00:09,259 --> 00:00:11,790
+11 partidos consecutivos sin perder en liga.
+
+6
+00:00:11,810 --> 00:00:14,596
+Nuestra simulación proyecta más de 3 goles por encuentro,
+
+7
+00:00:14,616 --> 00:00:17,309
+y nuestra selección es que se anoten al menos 3 goles,
+
+8
+00:00:17,329 --> 00:00:20,222
+con un 70.3% de probabilidad.
+
+9
+00:00:20,829 --> 00:00:24,019
+En España, Athletic recibe al Real Betis en San Mamés.
+
+10
+00:00:24,039 --> 00:00:25,828
+Esperamos un encuentro más cerrado,
+
+11
+00:00:25,848 --> 00:00:28,471
+con un 84.6% de probabilidad
+
+12
+00:00:28,491 --> 00:00:30,828
+de que se anoten menos de 5 goles.
+
+13
+00:00:31,370 --> 00:00:33,297
+Si combinamos estas 2 selecciones,
+
+14
+00:00:33,317 --> 00:00:35,071
+obtenemos una probabilidad estimada
+
+15
+00:00:35,091 --> 00:00:37,880
+del 59.5%.
+
+16
+00:00:38,564 --> 00:00:39,941
+Pero eso no es todo.
+
+17
+00:00:39,961 --> 00:00:42,924
+Tenemos 3 bonus individuales para esta jornada.
+
+18
+00:00:43,559 --> 00:00:46,434
+Nicolas Jackson, al menos 2 disparos totales.
+
+19
+00:00:46,454 --> 00:00:48,984
+Cumplió en 9 de sus últimos 10 partidos de liga
+
+20
+00:00:49,004 --> 00:00:52,663
+y nuestra simulación le da un 75.2%.
+
+21
+00:00:53,366 --> 00:00:55,996
+Nico Williams, al menos 2 disparos totales,
+
+22
+00:00:56,016 --> 00:00:59,257
+con un 74.3% de probabilidad.
+
+23
+00:00:59,933 --> 00:01:02,396
+Y Álvaro Vallés, al menos 3 atajadas,
+
+24
+00:01:02,416 --> 00:01:06,194
+con un 73.2% de probabilidad.
+
+25
+00:01:06,231 --> 00:01:08,304
+¿Cuál de estos pronósticos te convence más?
+
+26
+00:01:08,324 --> 00:01:10,321
+Síguenos para más análisis deportivos.
+
+27
+00:01:10,341 --> 00:01:12,052
+Esto es SIMULAB.
