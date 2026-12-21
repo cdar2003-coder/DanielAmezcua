@@ -1,8 +1,8 @@
 # SIMULAB · EP005 · Fútbol europeo · lunes 21 de diciembre de 2026 — Guion de narración
 
 **Jornada:** Premier League · LaLiga · 2026-12-21 · 2 partidos + 3 bonus
-**Voz:** ElevenLabs · *Isaac - Social Media Narrator (Mexican)* · `voice_id SJwqr0n8lWUMmoDZMkDN` · modelo `eleven_v4` · etiqueta `[energetic sports narrator]` · ⚠ tiempos ESTIMADOS
-**Duración:** 73 s (2197 frames a 30 fps)
+**Voz:** ElevenLabs · *Isaac - Social Media Narrator (Mexican)* · `voice_id SJwqr0n8lWUMmoDZMkDN` · modelo `eleven_v4` · etiqueta `[energetic sports narrator]`
+**Duración:** 73 s (2194 frames a 30 fps)
 
 | Escena | Tiempo | Narración (lo que se pronuncia) | Subtítulos |
 |---|---|---|---|
