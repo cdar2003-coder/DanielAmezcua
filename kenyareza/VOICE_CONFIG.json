@@ -1,0 +1,36 @@
+{
+  "provider": "ElevenLabs",
+  "language": "es-MX",
+  "note": "Voces permanentes. No cambiar entre capítulos: la continuidad de la serie depende de estos voice_id.",
+  "models": {
+    "offCamera": "eleven_v3",
+    "lipSync": "Diálogo hablado por Veo dentro del clip, convertido a la voz permanente con eleven_voice_changer_v2"
+  },
+  "loudness": { "voiceLUFS": -16, "masterLUFS": -14, "truePeakDb": -1 },
+  "characters": {
+    "kenyareza": {
+      "displayName": "Kenyareza", "voiceName": "Tamara", "voiceId": "45awEU2ZYXZdWPFsUd43",
+      "alternatives": { "Lupita": "7oWaNuEsJgbzQDsg87PN" },
+      "direction": "Seductora y controlada; la amenaza aparece cuando baja el volumen.",
+      "v3Tags": ["[whispers]", "[angry]", "[laughs softly]"], "captionColor": "#ff5470"
+    },
+    "bananiel": {
+      "displayName": "Bananiel", "voiceName": "Roberto", "voiceId": "x0yX9Y4vL2H5PDnUmUnx",
+      "alternatives": {},
+      "direction": "Joven, nervioso, al borde del llanto.",
+      "v3Tags": ["[nervous]", "[crying]", "[shouting]"], "captionColor": "#ffd83d"
+    },
+    "uvaleria": {
+      "displayName": "Uvaleria", "voiceName": "Mercedes", "voiceId": "pFJYpWh3xBDTWN61kygK",
+      "alternatives": { "Daniela": "2qhkuHoxkaBzoNZADbFO", "Yolanda": "T2hVhY4eduzTokIkSWvV" },
+      "direction": "Arrogante y desafiante, disfruta lo que revela.",
+      "v3Tags": ["[sarcastic]", "[mischievously]"], "captionColor": "#c58bff"
+    },
+    "pinardo": {
+      "displayName": "Piñardo", "voiceName": "Manolo", "voiceId": "RuxZbr5XLmqJDwa00WGZ",
+      "alternatives": { "Enrique": "s4b1o8ZY3HY5lrAvxGGY", "Eduardo": "6THLzUhwFJenQdDjg84s" },
+      "direction": "Grave, pausado, clínico. Nunca levanta la voz.",
+      "v3Tags": ["[calm]", "[ominous]"], "captionColor": "#ffb347"
+    }
+  }
+}

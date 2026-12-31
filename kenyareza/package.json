@@ -1,0 +1,42 @@
+{
+  "name": "kenyareza",
+  "version": "1.0.0",
+  "description": "Kenyareza: motor de frutinovelas verticales",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/captions": "4.0.553",
+    "@remotion/cli": "4.0.553",
+    "@remotion/fonts": "4.0.553",
+    "@remotion/media": "4.0.553",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.553",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "prepare-media": "node scripts/prepare_media.mjs",
+    "check": "node scripts/validate.mjs && node scripts/check_mix.mjs",
+    "estimate": "node scripts/estimate_cost.mjs",
+    "preview": "node scripts/render.mjs --preview",
+    "render": "node scripts/render.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "lint": "eslint src && tsc"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
+  "type": "module"
+}

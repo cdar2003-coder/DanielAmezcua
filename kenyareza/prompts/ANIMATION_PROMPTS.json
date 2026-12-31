@@ -1,0 +1,307 @@
+{
+  "episode": "EP01",
+  "flow": {
+    "name": "KENYAREZA - EP001 Mi marido era mi hijo",
+    "id": "6rJHl0qen8DkgjjmLfD9",
+    "nodes": {
+      "reference_sheet": "8ottKpqyg4QSt4WtTUN0",
+      "kenyareza": "NO0oR8bhSvf7GTlWMyF9",
+      "bananiel": "h1IEUM5cZnDmKWCzLEwd",
+      "uvaleria": "GqkG4tz86Vc9X5YTL7TP",
+      "pinardo": "qpZypatfKTj610pbF2pl"
+    }
+  },
+  "character_anchor": {
+    "kenyareza": "the CHERRY woman (glossy dark-red cherry head with stem and one green leaf, wine satin floor-length gown with thin spaghetti straps and a leg slit, ruby teardrop earrings, gold necklace)",
+    "bananiel": "the BANANA man (tall curved banana head, dark navy suit, open-collar navy shirt with NO tie and NO bow tie, white pocket square, silver watch)",
+    "uvaleria": "the GRAPE woman (purple skin, dark grape-cluster hair with vine leaf, emerald halter-neck gown with leg slit, gold hoop earrings)",
+    "pinardo": "the PINEAPPLE doctor (pineapple head with tall leafy crown, thin rectangular glasses, white lab coat with blue pen, dark vest, dark red tie)"
+  },
+  "image_suffix": "One full-bleed image, no text, no labels, no borders. Five-finger hands.",
+  "video_guardrails": "One continuous shot, locked framing with a very slow push-in. Only these fruit characters exist; both stay in their places in frame the whole time; no human people, nobody enters. Precise lip sync, only the speaking character moves the mouth. No music, no subtitles, no text.",
+  "shots": {
+    "v1": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity: keep each character's exact face, fruit head, body, colors, proportions and outfit. Three characters: the CHERRY woman (red cherry head with green leaf, wine satin gown, ruby earrings), the BANANA man (banana head, navy suit) and the GRAPE woman (purple grape-cluster hair, vine leaf, emerald gown, gold hoops).\nScene: grand mansion salon at night, tall arched windows with blue lightning and rain, crystal chandelier, dark mahogany, red velvet, candlelight, long shadows.\nComposition: the grape woman in the left foreground and the banana man in the right foreground, waist-up, just pulling apart from an embrace, guilty and shocked, his hands still on her shoulders, both looking back toward the cherry woman. In the center between them, in the open double doors, the cherry woman stands waist-up at medium distance, facing camera, clearly visible and well lit, furious, eyes wide, mouth open shouting, one arm pointing at them. All three faces fully visible, sharp, facing camera three-quarter. Anatomically correct hands with five fingers. Rich fruit-skin texture, volumetric light, shallow haze. One single full-bleed image, no text, no captions, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 8,
+          "generate_audio": true
+        },
+        "prompt": "3D animated telenovela scene, continuous single shot. The cherry woman in the doorway storms forward toward camera, furious, pointing, and shouts in Mexican Spanish with a sultry low female voice: \"¡¿Con mi propia hermana, desgraciado?!\" The banana man flinches and lets go. Then the purple grape woman turns to the cherry woman, nervous, hands raised, and says in Mexican Spanish: \"¡Hermana, puedo explicarlo! ¡Estoy embarazada!\" The banana man stays silent, mouth closed, eyes darting. Precise lip sync, exaggerated expressions, natural body movement, lightning flashes, rain, slow camera push-in. Characters keep exact design, faces and outfits. No music, no subtitles, no text."
+      },
+      "review": "Usar 0-3.4 s completo. Desde 4.7 s Veo cambia a Bananiel por una humana: por eso se recorta sobre Uvaleria. Regla que salió de aquí: máximo dos personajes hablando por clip y decir siempre 'only these fruit characters, nobody enters'."
+    },
+    "v2": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity: exact faces, fruit heads, colors, proportions, outfits. Only two characters: the BANANA man (banana head, navy suit) and the GRAPE woman (purple grape-cluster hair, vine leaf, emerald gown, gold hoops).\nScene: grand mansion salon at night, arched windows with blue lightning and rain, candles, red velvet, dark mahogany.\nComposition: tight dramatic chest-up two-shot, grape woman on the left, banana man on the right, facing each other in three-quarter view so both faces are fully visible to camera. He is desperate, sweating, mouth open, hands pleading. She stares at him coldly, calculating, chin raised, lips closed. Rich fruit-skin texture, rim light, shallow depth of field. Anatomically correct five-finger hands. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 8,
+          "generate_audio": true
+        },
+        "prompt": "3D animated telenovela, one continuous shot, locked framing with a very slow push-in. Only these two fruit characters exist; both stay in their places in frame the whole time; no human people, nobody enters. The banana man, desperate, shakes his hands and pleads in Mexican Spanish with a young male voice: \"¡Dile quién es el padre!\" The grape woman keeps her arms crossed, silent. Then a pause. She slowly looks him up and down, leans in, and says coldly in Mexican Spanish with an arrogant female voice: \"Tú no eres el padre… eres el bebé.\" The banana man's jaw drops in silent horror. Precise lip sync, exaggerated facial acting, blinking, breathing. Lightning outside the windows, rain only outside. No music, no subtitles, no text."
+      },
+      "review": "Aprobado completo."
+    },
+    "v3": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity. Only one character: the CHERRY woman (glossy red cherry head with stem and green leaf, wine satin gown, ruby earrings).\nExtreme close-up of her face, centered, frozen in absolute shock and dawning horror, eyes huge and glistening, mouth slightly open, one tear, blue lightning on one side and warm candlelight on the other, dark blurred mansion salon behind. Visible water droplets and realistic cherry skin. Leaf and stem fully inside frame. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 4,
+          "generate_audio": false
+        },
+        "prompt": "3D animated telenovela extreme close-up, one continuous shot, locked framing. Only the cherry woman; nobody enters. She is frozen in shock, blinks once, her eyes slowly widen in disbelief, her lower lip trembles, the tear rolls down her cheek, her left eyelid twitches. She does not speak. Lightning flashes across her face. Her colors, face and outfit stay exactly the same. No text."
+      },
+      "review": "Aprobado 0-2.9 s; después el rayo tapa la cara."
+    },
+    "v4": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity: exact faces, fruit heads, colors, proportions, outfits. Only two characters: the CHERRY woman (wine satin gown, ruby earrings) and the PINEAPPLE doctor (pineapple head with leafy crown, round glasses, white lab coat, shirt and tie).\nScene: sinister old-fashioned medical office at night, dark green walls, specimen jars with glowing seeds and fruits, anatomical plant charts without readable text, a green banker's lamp, venetian-blind shadows.\nComposition: waist-up. The cherry woman on the left leaning over the desk, distressed, mouth open speaking. The pineapple doctor on the right seated behind the desk, calm, fingers interlaced, faint unsettling half-smile. Both faces fully visible in three-quarter view, sharp. Five-finger hands. Full pineapple crown inside frame. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 8,
+          "generate_audio": true
+        },
+        "prompt": "3D animated psychological-horror telenovela, one continuous shot, locked framing with a very slow push-in. Only these two fruit characters exist; both stay in their places in frame the whole time; no human people, nobody enters. The cherry woman leaning on the desk says, distraught, in Mexican Spanish with a sultry female voice: \"¡Doctor, mi familia se está volviendo loca!\" The pineapple doctor stays still, silent, watching her. A short pause. Then the pineapple doctor tilts his head and says slowly in Mexican Spanish with a deep, grave, mature male voice: \"Hace veinte años usted perdió un hijo, ¿verdad?\" The cherry woman freezes, silent, mouth closed. Precise lip sync, only the speaking character moves the mouth, exaggerated facial acting, blinking. Green lamp flickers. No music, no subtitles, no text."
+      },
+      "review": "Usar hasta 5.95 s; luego se va a negro."
+    },
+    "v5": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity. Scene: sinister old-fashioned medical office at night, dark green walls, specimen jars with glowing seeds, green banker's lamp, venetian-blind shadows.\nComposition: over-the-shoulder shot from behind the PINEAPPLE doctor (white lab coat, leafy crown, seen from behind, dark, out of focus on the right edge). His hand holds up an old sepia photograph in the lower foreground, facing the camera, showing a baby banana wrapped in a blanket inside a cradle. Behind it, facing the camera, center of frame and sharply lit, the CHERRY woman (glossy red cherry head, green leaf, wine satin gown, ruby earrings) stares at the photograph, pale with dread, lips closed. Five-finger hands. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 8,
+          "generate_audio": false
+        },
+        "prompt": "3D animated psychological-horror telenovela, one continuous shot. Only the cherry woman and the back of the pineapple doctor; no human people, nobody enters. At first she whispers a short frightened question, lips moving briefly, then closes her mouth and listens in silence. The doctor's hand slowly raises the old photograph a little closer to her. She looks down at the photograph, recognizes the baby, her eyes widen, her breathing stops, her hand trembles on her chest, a tear falls. The camera slowly pushes in past the photograph to a tight close-up of her horrified face, lips closed. Green lamp flickers. No text."
+      },
+      "review": "Usar hasta 4.6 s; después la cara se pone verde. Se alarga con cámara lenta."
+    },
+    "v6": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity: exact faces, fruit heads, colors, proportions, outfits. Only two characters: the CHERRY woman (wine satin gown, ruby earrings) and the BANANA man (navy suit).\nScene: mansion dining room at night, walls covered with many antique clocks with plain dials, a single birthday cake with lit candles and white frosting on the table, rain on windows, long shadows.\nComposition: the banana man sits at the table on the right behind the cake, crying, big tears running down, lit from below by candle flames. The cherry woman stands on the left, leaning toward him, furious, mouth open. Both waist-up, both faces fully visible in three-quarter view, sharp. Five-finger hands. Full banana tip inside frame. One full-bleed image, no text on cake, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 6,
+          "generate_audio": true
+        },
+        "prompt": "3D animated telenovela, one continuous shot, locked framing. Only these two fruit characters exist; both stay in their places in frame the whole time; no human people, nobody enters. The cherry woman leans toward the banana man and shouts furiously in Mexican Spanish with a sultry low female voice: \"¡¿Desde cuándo sabes que eres mi hijo?!\" The banana man sobs silently, mouth closed, tears falling. Then he looks up at her and wails in Mexican Spanish with a young male voice: \"¡Desde mañana!\" The cherry woman freezes, confused, mouth closed. Precise lip sync, only the speaking character moves the mouth, exaggerated facial acting. Candle flames flicker. No music, no subtitles, no text."
+      },
+      "review": "Aprobado."
+    },
+    "v7": {
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 4,
+          "generate_audio": false
+        },
+        "prompt": "3D animated horror shot. An old dark mansion wall covered with dozens of antique clocks with Roman numerals and brass pendulums, candlelight and blue lightning. All the clock hands spin backwards, counterclockwise, faster and faster, pendulums swinging wildly, candle flames bending, dust floating. The camera pushes in fast toward the largest central clock with a slight dutch tilt. No people, no characters, no text."
+      },
+      "review": "Las manecillas giraban hacia adelante: el montaje lo invierte (reverse)."
+    },
+    "v8": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity. Only one character standing: the GRAPE woman (purple grape-cluster hair, vine leaf, emerald gown, gold hoops).\nScene: dark mansion dining room at night, walls covered with antique clocks with plain dials, blue lightning, candlelight.\nComposition: waist-up, centered, facing camera, cold knowing smile. She holds up with both hands at chest height a framed old sepia family photograph facing the camera: four people in the picture wearing a wine gown, a navy suit, an emerald gown and a white lab coat, and all four have the very same identical red cherry face, stiff and creepy. Her own face fully visible above the photograph. Five-finger hands. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 6,
+          "generate_audio": true
+        },
+        "prompt": "3D animated psychological-horror telenovela, one continuous shot, locked framing with a very slow push-in. Only the grape woman; no human people, nobody enters. She holds the framed photograph still, tilts her head and says slowly in Mexican Spanish with an arrogant, chilling female voice: \"Todavía no entiendes, hermana. Ninguno de nosotros existe.\" Then she smiles coldly, lips closed. The photograph stays unchanged. Precise lip sync, blinking, subtle head movement, candle flicker, lightning outside the window. No music, no subtitles, no text."
+      },
+      "review": "Aprobado."
+    },
+    "v9": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity: exact faces, fruit heads, colors, proportions, outfits. Three characters: the PINEAPPLE doctor (leafy crown, round glasses, white lab coat), the BANANA man (navy suit) and the GRAPE woman (emerald gown).\nScene: dark mansion dining room at night, antique clocks on walls, cold clinical light spilling in from an open door.\nComposition: the pineapple doctor in the foreground on the left, waist-up, cold and disappointed, lips closed, holding a small metal control box in one hand, his other thumb about to press its large glowing red button, red light on his face and glasses. In the background on the right, the banana man and the grape woman stand side by side, terrified, clearly visible. Five-finger hands. Full crown inside frame. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 6,
+          "generate_audio": false
+        },
+        "prompt": "3D animated psychological-horror telenovela, one continuous shot, locked framing. Only these three fruit characters; no human people, nobody enters. The pineapple doctor in the foreground looks up coldly and says slowly in Spanish, lips moving clearly: \"El experimento ha vuelto a fracasar.\" Then he presses the glowing red button; a red flash pulses. In the background the banana man and the grape woman look at each other in terror and dissolve into glowing dust and vanish completely, leaving the room empty behind him. The doctor does not move from his place and shows no emotion. No text."
+      },
+      "review": "Cortar en 3.35 s, en el pico de chispas; después los personajes reaparecen."
+    },
+    "v11": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity. Only one character: the CHERRY woman (glossy red cherry head with stem and green leaf, wine satin gown, ruby earrings).\nScene: dark mansion dining room at night, antique clocks blurred behind her, red light from one side, candlelight from below.\nComposition: chest-up close shot, centered, head slightly lowered, looking straight into the camera from under her brows with an elegant, deranged, seductive smile starting to form, lips just parted, one hand raised near her chin. Menacing and glamorous. Leaf and stem inside frame. Five-finger hand. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 8,
+          "generate_audio": true
+        },
+        "prompt": "3D animated psychological-horror telenovela, one continuous shot with a slow push-in to her face. Only the cherry woman; no human people, nobody enters. She begins to laugh slowly and quietly, shoulders shaking, then stops, stares straight into the camera and says in Mexican Spanish with a low seductive, menacing female voice: \"¿Experimento? Piñardo… ¿todavía crees que tú eres el científico?\" She ends with a chilling smile. Precise lip sync, blinking, elegant deranged acting, candle flames flicker, red light. No music, no subtitles, no text."
+      },
+      "review": "Aprobado. El cierre sirve también para el susurro final."
+    },
+    "v12": {
+      "keyframe": {
+        "model": "gemini-nano-banana-2.1",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "1K"
+        },
+        "prompt": "Vertical 9:16 film still from a 3D-animated luxury telenovela with psychological-horror lighting. Use the reference sheet only for character identity. Only one character: the PINEAPPLE doctor (pineapple head with leafy crown, round glasses, white lab coat, shirt and tie).\nScene: dark mansion dining room at night, antique clocks blurred behind, red and cold blue light.\nComposition: chest-up, centered, he holds both open hands up in front of his chest and stares down at them in horror, mouth open, glasses slipping. His fingertips are beginning to turn into small round glossy red cherries with green stems, the skin of his fingers turning red. Face and both hands sharp and fully visible, full crown inside frame. One full-bleed image, no text, no labels, no borders."
+      },
+      "video": {
+        "model": "veo-3.1-lite-generate-001",
+        "parameters": {
+          "aspect_ratio": "9:16",
+          "resolution": "720p",
+          "duration_secs": 4,
+          "generate_audio": false
+        },
+        "prompt": "3D animated psychological-horror telenovela, one continuous shot. Only this pineapple doctor exists; no other people, nobody enters. He stares at his trembling hands in horror as his fingers swell and turn into glossy red cherries with green stems, the redness creeping down over his palms and wrists; more cherries pop out. He looks from one hand to the other, gasps, shakes his head, glasses slipping, eyes wide. His pineapple head and face stay exactly the same. Slow push-in, flickering red light. No text."
+      },
+      "review": "Usar 0-3 s; después las cerezas se caen."
+    }
+  },
+  "turnarounds": {
+    "kenyareza": {
+      "status": "pendiente",
+      "model": "gemini-nano-banana-2.1",
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K"
+      },
+      "prompt": "Character turnaround sheet of the CHERRY woman (glossy dark-red cherry head with stem and one green leaf, wine satin floor-length gown with thin spaghetti straps and a leg slit, ruby teardrop earrings, gold necklace), exactly as in the reference image: same face, colors, proportions and outfit. Four full-body views side by side on a plain neutral gray background, same scale and neutral pose: front, three-quarter left, side profile, back. Soft even studio light, 3D-animated film quality, five-finger hands. No text, no labels."
+    },
+    "bananiel": {
+      "status": "pendiente",
+      "model": "gemini-nano-banana-2.1",
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K"
+      },
+      "prompt": "Character turnaround sheet of the BANANA man (tall curved banana head, dark navy suit, open-collar navy shirt with NO tie and NO bow tie, white pocket square, silver watch), exactly as in the reference image: same face, colors, proportions and outfit. Four full-body views side by side on a plain neutral gray background, same scale and neutral pose: front, three-quarter left, side profile, back. Soft even studio light, 3D-animated film quality, five-finger hands. No text, no labels."
+    },
+    "uvaleria": {
+      "status": "pendiente",
+      "model": "gemini-nano-banana-2.1",
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K"
+      },
+      "prompt": "Character turnaround sheet of the GRAPE woman (purple skin, dark grape-cluster hair with vine leaf, emerald halter-neck gown with leg slit, gold hoop earrings), exactly as in the reference image: same face, colors, proportions and outfit. Four full-body views side by side on a plain neutral gray background, same scale and neutral pose: front, three-quarter left, side profile, back. Soft even studio light, 3D-animated film quality, five-finger hands. No text, no labels."
+    },
+    "pinardo": {
+      "status": "pendiente",
+      "model": "gemini-nano-banana-2.1",
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "1K"
+      },
+      "prompt": "Character turnaround sheet of the PINEAPPLE doctor (pineapple head with tall leafy crown, thin rectangular glasses, white lab coat with blue pen, dark vest, dark red tie), exactly as in the reference image: same face, colors, proportions and outfit. Four full-body views side by side on a plain neutral gray background, same scale and neutral pose: front, three-quarter left, side profile, back. Soft even studio light, 3D-animated film quality, five-finger hands. No text, no labels."
+    }
+  },
+  "audio": {
+    "sfx": [
+      "Heavy wooden mansion double doors slam open violently with a loud thunder crack",
+      "Telenovela dramatic shock sting, orchestral hit with low brass and shrieking strings, single impact with dark reverb tail",
+      "Many antique clocks ticking faster and faster in reverse, warped rewinding tape, eerie grandfather clock chimes played backwards",
+      "Heavy industrial button press click, then power-down electric zap and a ghostly whoosh as people dissolve into dust",
+      "Wet organic transformation, squishing fruit skin stretching and popping, creepy body horror cartoon foley",
+      "Newborn baby crying alone in a large dark empty room, long echo, unsettling horror ambience",
+      "Heavy night rain against mansion windows with distant rolling thunder and faint old clock ticking, interior ambience",
+      "Slow deep human heartbeat, close and tense, low frequency thumps"
+    ],
+    "music": [
+      "Instrumental original score for a dark-comedy Mexican telenovela turned psychological horror. Starts immediately with a dramatic stab, no intro. Tense pizzicato strings and tremolo violins, music-box motif in a minor key, low cello ostinato, detuned piano, subtle ticking percussion. Builds in waves with suspense, grows distorted and unsettling in the last third with reversed textures, ends on an unresolved note. Leaves space for dialogue. No vocals."
+    ],
+    "v3_lines": [
+      "[fearful, voice trembling] Sí… ¿cómo lo sabe?",
+      "[slow, calm, sinister] Porque yo lo cultivé de nuevo. [pause] Su nombre… es Bananiel.",
+      "[cold, disappointed, grave] El experimento… ha vuelto a fracasar.",
+      "[whispers, tender and menacing] Feliz cumpleaños… hijo.",
+      "[laughs softly, slowly building] Ja… ja, ja… [evil laugh, deranged] ¡Ja, ja, ja, ja, ja!"
+    ]
+  }
+}

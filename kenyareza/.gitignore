@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Derivados: se regeneran con npm run prepare-media y npm run render
+output/*
+!output/.gitkeep
+assets/voices/**/*.wav
+assets/video/ep*/
+# Los clips crudos cuestan créditos: sí se versionan aunque el repo ignore *.mp4
+!assets/video/raw/*.mp4
